@@ -142,9 +142,8 @@ Portable, x64 and ARM64), macOS (Apple Silicon, Intel and Universal), Linux x64
 (AppImage, DEB, RPM) and Android (signed APKs, with and without Google Play
 services), plus a standalone web bundle and `SHA256SUMS.txt`. Windows builds are unsigned;
 macOS builds are Developer ID signed, notarized and stapled. The iOS beta is
-available through TestFlight invitations. Android 0.4.0 is available to Google
-Play internal testers while Google reviews the production release. The hosted
-web app is "Available" and is served from
+available through TestFlight invitations. Android is available on Google Play
+via `/download/android-play`. The hosted web app is "Available" and is served from
 `app.ultratasks.app` and updated separately. When a release changes this, update together: the platform
 section of the home page, the FAQ, the meta description, `operatingSystem` in
 the structured data, the download page cards, the download button labels in
@@ -180,9 +179,9 @@ lots of white space (Ente). Decisions worth keeping:
   body, Bold for buttons and small headings. Rubik Bold has a very narrow space, so
   bold elements get a little extra `word-spacing` in `styles.css`. No stickers,
   sparkles or decorative illustrations.
-- The download buttons name the visitor's system ("Download for Windows",
-  "macOS", "Linux" or "Android") and open the download page, where that
-  system's card is marked "For your device". iPhones, iPads and unrecognised
+- The download buttons name the visitor's system. On Android, they open the
+  Google Play listing. On Windows, macOS and Linux, they open the download page,
+  where that system's card is marked "For your device". iPhones, iPads and unrecognised
   systems keep the generic "Download for desktop" label (iOS with an honest
   note), and so does anyone without JavaScript.
 - Every visual is a real screenshot or a crop of one. The first step uses a

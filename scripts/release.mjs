@@ -1,8 +1,7 @@
-// Everything the website knows about the current release lives in
-// data/release.json. This module turns that one file into
+// The release manifest in data/release.json drives
 //
-//   - the stable download addresses (/download/windows, /download/android, ...),
-//     each of which redirects to the matching file on the GitHub release,
+//   - stable download addresses for GitHub release assets, alongside store
+//     and release notes links,
 //   - the parts of download/index.html that change with every release
 //     (file sizes, links, checksums, the Docker image, the release notes snippet),
 //   - the checks that keep the page and the manifest in step.
@@ -34,7 +33,7 @@ export const APP_FILES = [
   { id: "linux-appimage", platform: "linux", pattern: /\.AppImage$/, primary: true, button: "Download AppImage", label: "AppImage", kind: ".AppImage" },
   { id: "linux-deb", platform: "linux", pattern: /\.deb$/, label: "Debian, Ubuntu", kind: ".deb" },
   { id: "linux-rpm", platform: "linux", pattern: /\.rpm$/, label: "Fedora, openSUSE", kind: ".rpm" },
-  { id: "android", platform: "android", pattern: /-Android\.apk$/, primary: true, button: "Download APK", label: "Standard", kind: ".apk" },
+  { id: "android", platform: "android", pattern: /-Android\.apk$/, label: "Standard", kind: ".apk" },
   { id: "android-fdroid", platform: "android", pattern: /-Android-FDroid\.apk$/, label: "Without Google Play services", kind: ".apk" },
   { id: "web-bundle", platform: "web", pattern: /^ultra-tasks-web-.*\.tar\.gz$/, optional: true, primary: true, button: "Download web bundle", label: "Self-hosted web bundle", kind: ".tar.gz" },
   { id: "web-bundle-checksum", platform: "web", pattern: /^ultra-tasks-web-.*\.tar\.gz\.sha256$/, optional: true, label: "Web bundle checksum", kind: ".sha256" },
@@ -44,8 +43,9 @@ export const SERVER_FILES = [
   { id: "server-compose", pattern: /\.tar\.gz$/, label: "Compose bundle", kind: ".tar.gz" },
   { id: "server-compose-checksum", pattern: /\.tar\.gz\.sha256$/, label: "Checksum", kind: ".sha256" },
 ];
-// Stable addresses that open a page on GitHub instead of downloading a file.
+// Stable addresses that open a store listing or release notes page.
 export const PAGE_LINKS = [
+  { id: "android-play", from: () => "https://play.google.com/store/apps/details?id=app.ultratasks" },
   { id: "release-notes", from: (m) => m.app.url },
   { id: "server-release-notes", from: (m) => m.server.url },
 ];
@@ -228,11 +228,13 @@ const sizeOf = (file) => formatSize(file.asset.size);
 function renderFiles(manifest, platform) {
   const files = appFiles(manifest).filter((file) => file.platform === platform);
   const primary = files.find((file) => file.primary);
-  if (!primary) return "";
   const others = files.filter((file) => file !== primary);
-  const lines = [
-    `<a class="button" href="${primary.path}"><span>${escapeHtml(primary.button)}</span><span class="dl-size">${sizeOf(primary)}</span></a>`,
-  ];
+  const lines = [];
+  if (primary) {
+    lines.push(
+      `<a class="button" href="${primary.path}"><span>${escapeHtml(primary.button)}</span><span class="dl-size">${sizeOf(primary)}</span></a>`,
+    );
+  }
   if (others.length) {
     lines.push('<ul class="dl-files">');
     for (const file of others) {

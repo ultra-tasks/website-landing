@@ -81,6 +81,11 @@ if (platformNames[platform]) {
     name.textContent = platformNames[platform];
   }
 }
+if (platform === "android") {
+  for (const link of document.querySelectorAll("a[data-android-href]")) {
+    link.setAttribute("href", link.dataset.androidHref);
+  }
+}
 const platformNote = document.querySelector("[data-os-note]");
 if (platformNote && platformNotes[platform]) {
   platformNote.textContent = platformNotes[platform];

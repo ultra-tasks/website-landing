@@ -60,16 +60,17 @@ test("the committed manifest is valid and every asset has a stable address", asy
   assert.equal(new Set(rules.map((rule) => rule.from)).size, rules.length);
   for (const rule of rules) {
     assert.match(rule.from, /^\/download\/[a-z0-9-]+$/);
-    assert.match(rule.to, /^https:\/\/github\.com\/ultra-tasks\//);
+    if (rule.kind === "file") assert.match(rule.to, /^https:\/\/github\.com\/ultra-tasks\//);
   }
 });
 
-test("each platform has one main download and every file lands on its own address", () => {
+test("desktop platforms have a primary file and every file has its own address", () => {
   const manifest = sample();
   const files = appFiles(manifest);
-  for (const platform of ["windows", "macos", "linux", "android"]) {
+  for (const platform of ["windows", "macos", "linux"]) {
     assert.equal(files.filter((file) => file.platform === platform && file.primary).length, 1);
   }
+  assert.ok(files.filter((file) => file.platform === "android").every((file) => !file.primary));
   const byId = Object.fromEntries(files.map((file) => [file.id, file.asset.name]));
   assert.equal(byId.windows, "Ultra-Tasks-9.9.9-Setup.exe");
   assert.equal(byId["windows-portable"], "Ultra-Tasks-9.9.9-Portable.exe");
@@ -117,7 +118,7 @@ test("a missing download, a bad checksum or an unpinned image is rejected", () =
   assert.throws(() => validateManifest(unpinned), /server\.image/);
 });
 
-test("redirect rules point every address at the current release", () => {
+test("redirect rules point to the current release and the Android store listing", () => {
   const manifest = sample();
   const text = redirectsText(manifest);
   assert.match(
@@ -126,8 +127,12 @@ test("redirect rules point every address at the current release", () => {
   );
   assert.match(text, /^\/download\/release-notes\s+https:\/\/github\.com\/ultra-tasks\/ultra-tasks\/releases\/tag\/ultra-tasks-v9\.9\.9\s+302$/m);
   assert.match(text, /^\/download\/server-compose\s+.*\/server-v1\.0\.0-beta\.1\/bundle-/m);
-  // Page links are not files, so nothing treats them as downloads.
-  assert.equal(redirectRules(manifest).filter((rule) => rule.kind === "page").length, 2);
+  assert.match(text, /^\/download\/android-play\s+https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.ultratasks\s+302$/m);
+  assert.match(text, /^\/download\/android\s+.*\/Ultra-Tasks-9\.9\.9-Android\.apk\s+302$/m);
+  assert.deepEqual(
+    redirectRules(manifest).filter((rule) => rule.kind === "page").map((rule) => rule.id),
+    ["android-play", "release-notes", "server-release-notes"],
+  );
 });
 
 test("release notes become short plain highlights", () => {
@@ -168,6 +173,8 @@ test("generated blocks are rewritten in place, escaped, indented and repeatable"
   assert.match(once, /^ {4}<li>Something good &amp; new arrived in this release\.<\/li>$/m);
   assert.match(once, /Version <strong>9\.9\.9<\/strong> · 5 January 2030/);
   assert.match(once, /href="\/download\/windows"/);
+  assert.match(once, /<li><a href="\/download\/android">/);
+  assert.match(once, /<li><a href="\/download\/android-fdroid">/);
   assert.match(once, /docker pull ghcr\.io\/ultra-tasks\/ultra-tasks-server:sha-0123456789abcdef/);
   assert.equal(applyRegions(once, manifest), once, "a second run changes nothing");
   // Windows line endings survive.
