@@ -9,6 +9,7 @@ await mkdir("dist", { recursive: true });
 for (const file of [
   "index.html",
   "404.html",
+  "_headers",
   "styles.css",
   "script.js",
   "assets",

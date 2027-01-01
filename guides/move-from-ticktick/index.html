@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Move from TickTick to Ultra Tasks: a step-by-step import guide</title>
+    <meta
+      name="description"
+      content="Download a TickTick backup and import it into Ultra Tasks from Settings. See which lists, due dates and tags carry over, and what you need to set again."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://ultratasks.app/guides/move-from-ticktick/"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Ultra Tasks" />
+    <meta property="og:title" content="Move from TickTick to Ultra Tasks" />
+    <meta
+      property="og:description"
+      content="Download a TickTick backup and import it into Ultra Tasks from Settings. See which lists, due dates and tags carry over, and what you need to set again."
+    />
+    <meta
+      property="og:image"
+      content="https://ultratasks.app/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Ultra Tasks Today view showing a calm list of everyday tasks."
+    />
+    <meta
+      property="og:url"
+      content="https://ultratasks.app/guides/move-from-ticktick/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/assets/fonts/rubik-400.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/rubik-700.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="/script.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "headline": "Move from TickTick to Ultra Tasks",
+            "description": "Download a TickTick backup and import it into Ultra Tasks from Settings. See which lists, due dates and tags carry over, and what you need to set again.",
+            "datePublished": "2027-01-01",
+            "dateModified": "2027-01-01",
+            "inLanguage": "en",
+            "mainEntityOfPage": "https://ultratasks.app/guides/move-from-ticktick/",
+            "image": "https://ultratasks.app/assets/og-image.png",
+            "author": { "@type": "Person", "name": "Adrian Chase" },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Ultra Tasks",
+              "url": "https://ultratasks.app/"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Ultra Tasks",
+                "item": "https://ultratasks.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://ultratasks.app/guides/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Move from TickTick to Ultra Tasks"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Ultra Tasks home"
+          ><img src="/assets/logo.svg" width="32" height="32" alt="" /><span
+            >Ultra Tasks</span
+          ></a
+        >
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="main-navigation" aria-label="Main navigation">
+          <a href="/#how">How it works</a>
+          <a href="/#privacy">Privacy</a>
+          <a href="/#compare">Compare</a>
+          <a href="/#faq">FAQ</a>
+          <a href="/guides/" aria-current="page">Guides</a>
+          <a
+            href="https://github.com/ultra-tasks/ultra-tasks"
+            class="nav-github"
+            >GitHub</a
+          >
+          <a href="https://app.ultratasks.app/">Try in browser</a>
+          <a href="https://app.ultratasks.app/account?view=login" data-account-link="login" hidden>Sign in</a>
+          <a class="button button-small" href="/download/">Download</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+<article class="guide">
+<header class="guide-head narrow">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<ol>
+<li><a href="/guides/">Guides</a></li>
+<li aria-current="page">Move from TickTick</li>
+</ol>
+</nav>
+<h1>Move from TickTick<br /><em>to Ultra Tasks.</em></h1>
+<p class="guide-lede">One TickTick backup file holds all your lists. Import it from Settings, and your open tasks arrive as new projects, next to anything you already have.</p>
+<p class="guide-meta">By Adrian Chase · Updated <time datetime="2027-01-01">1 January 2027</time> · Based on the Ultra Tasks 0.4.0 documentation</p>
+</header>
+<div class="prose narrow">
+<div class="callout">
+<p><strong>In short</strong></p>
+<ul>
+<li>You need one CSV backup from the TickTick web app. It covers every list.</li>
+<li>The file is read on your device. Nothing is uploaded, and TickTick is not changed.</li>
+<li>Open tasks, subtasks, checklists, tags and due dates come across.</li>
+<li>Repeating rules, reminders, habits and attachments do not. Recreate the ones you rely on.</li>
+</ul>
+</div>
+<h2 id="export">Step 1. Download your TickTick backup</h2>
+<ol>
+<li>Open TickTick in your web browser and sign in.</li>
+<li>Go to <strong>Settings</strong>, then <strong>Backup</strong>.</li>
+<li>Select <strong>Generate backup</strong>. A <code>.csv</code> file downloads.</li>
+</ol>
+<p>The importer reads the column names of an English backup. If Ultra Tasks later says the file is not a TickTick backup, switch TickTick to English and generate the file again.</p>
+<h2 id="import">Step 2. Import it into Ultra Tasks</h2>
+<ol>
+<li><a href="/download/">Install Ultra Tasks</a>, or <a href="https://app.ultratasks.app/">open the web app</a>. The web app keeps tasks in that browser only and does not sync, so install the app if you plan to stay.</li>
+<li>Open <strong>Settings</strong>, then <strong>Import &amp; export</strong>.</li>
+<li>In <strong>Import from</strong>, choose <strong>TickTick</strong>, then choose the backup file.</li>
+<li>Check the project and task counts. Closed tasks are left out.</li>
+<li>Select <strong>Import tasks</strong>.</li>
+</ol>
+<h2 id="carries-over">What carries over</h2>
+<div class="comparison-scroll" tabindex="0" role="region" aria-label="What carries over from TickTick; scroll horizontally on smaller screens">
+<table>
+<thead>
+<tr><th scope="col">In TickTick</th><th scope="col">In Ultra Tasks</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Lists</th><td>Projects. Two lists with the same name in different folders become <code>Folder / List</code>. Your Inbox becomes “Inbox (TickTick)”.</td></tr>
+<tr><th scope="row">Open tasks and subtasks</th><td>Tasks and subtasks. Anything nested deeper than two levels becomes a direct subtask of its top-level task.</td></tr>
+<tr><th scope="row">Checklists</th><td>Subtasks, with checked items done. A checklist on a subtask is kept in its notes.</td></tr>
+<tr><th scope="row">Task content</th><td>Task notes.</td></tr>
+<tr><th scope="row">Tags</th><td>Tags, on top-level tasks.</td></tr>
+<tr><th scope="row">Priorities</th><td><code>p1</code>, <code>p2</code> and <code>p3</code> tags for high, medium and low, on top-level tasks.</td></tr>
+<tr><th scope="row">Due dates and times</th><td>Due dates and times.</td></tr>
+<tr><th scope="row">Repeating tasks</th><td>The next due date. The repeat rule is written in the task notes.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="needs-a-look">What does not carry over</h2>
+<ul>
+<li>Completed, archived and won’t-do tasks, and lists that hold only those.</li>
+<li>Folders and kanban columns. The order of tasks is kept.</li>
+<li>Reminders.</li>
+<li>Habits, focus records, comments and attachments. They are not in the TickTick backup.</li>
+</ul>
+<h2 id="repeat">Step 3. Set your repeating tasks again</h2>
+<p>Search for <code>Repeats:</code> to find tasks that had a repeat rule. For example, <code>RRULE:FREQ=WEEKLY;INTERVAL=1</code> means every week. Set the repeat on each task you still need. See <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/docs/wiki/2.06-Manage-Repeating-Tasks.md">how repeating tasks work</a>.</p>
+<h2 id="right-fit">What you gain, and what you give up</h2>
+<p>With Ultra Tasks, your tasks live on your device, the core app needs no account, and time tracking is part of every task. Optional <a href="/guides/encrypted-to-do-list/">UltraSync encrypts tasks before they leave your device</a>. In return, you give up a habit tracker that imports your history, shared lists and a generally available iOS app. Ultra Tasks is in beta, so keep your TickTick account until you are settled.</p>
+<h2 id="questions">Questions</h2>
+<div class="faq-list">
+<details>
+<summary>Do I need to import one list at a time?</summary>
+<p>No. The TickTick backup holds all your lists, and they are imported together.</p>
+</details>
+<details>
+<summary>What if I import the same file twice?</summary>
+<p>You get duplicates. Delete the extra projects.</p>
+</details>
+<details>
+<summary>What if the import stops partway?</summary>
+<p>Delete the project named in the message, and any others already created from that file, before you try again.</p>
+</details>
+<details>
+<summary>Can I keep using TickTick at the same time?</summary>
+<p>Yes, but the two do not sync. The import is a one-time copy.</p>
+</details>
+</div>
+<p class="guide-sources">This guide follows the <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/docs/wiki/2.22-Import-from-TickTick.md">Ultra Tasks import reference</a>. TickTick may change its menus. Trust the preview and your own check of the result over any general rule.</p>
+<div class="download-panel guide-cta">
+            <h2 id="try">Ready to try it?</h2>
+            <p>Free, open source, and no account needed.</p>
+            <div class="hero-actions">
+              <a class="button" href="/download/"
+                ><span>Download for <span data-os-name>desktop</span></span></a
+              >
+              <a class="button button-quiet" href="/">About Ultra Tasks</a>
+            </div>
+          </div>
+</div>
+</article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="/" aria-label="Ultra Tasks home"
+              ><img src="/assets/logo.svg" width="28" height="28" alt="" /><span
+                >Ultra Tasks</span
+              ></a
+            >
+            <p>A little calm for your everyday.</p>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="/#how">How it works</a>
+            <a href="/privacy-policy/">Privacy policy</a>
+            <a href="/#compare">Compare</a>
+            <a href="/#faq">FAQ</a>
+            <a href="/download/">Download</a>
+            <a href="/guides/">Guides</a>
+            <a href="https://github.com/ultra-tasks/ultra-tasks">GitHub</a>
+            <a href="https://github.com/ultra-tasks/ultra-tasks/issues"
+              >Say hello</a
+            >
+          </nav>
+        </div>
+        <p class="footer-note" id="site-analytics">
+          <strong>About this website.</strong> It uses
+          <a href="https://www.cloudflare.com/web-analytics/"
+            >Cloudflare Web Analytics</a
+          >
+          to count visits: your browser loads a small script from Cloudflare and
+          reports each page view. Cloudflare says it uses no cookies or
+          localStorage and does not fingerprint visitors for analytics. The
+          Ultra Tasks app itself has no analytics.
+        </p>
+        <div class="footer-bottom">
+          <p>
+            © <span id="copyright-year">2026</span> Ultra Tasks. Independently
+            maintained by Adrian Chase. Licensed under the
+            <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/LICENSE"
+              >GNU AGPL</a
+            >.
+          </p>
+          <p>
+            Built on
+            <a href="https://github.com/super-productivity/super-productivity"
+              >Super Productivity</a
+            >. Made possible by open source.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

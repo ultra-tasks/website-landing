@@ -53,6 +53,30 @@ Search Console and Bing Webmaster Tools, a `www` DNS record and redirect, a
 redirect or noindex for the `pages.dev` copy of the site, GitHub topics and the
 stale "planned website" line in the app README, and directory listings.
 
+## Status (1 January 2027)
+
+Added: guides for TickTick, quick add, encrypted to-do lists and Super
+Productivity; a "What is Ultra Tasks?" FAQ entry; `Organization` structured data;
+and a `_headers` file that keeps the `pages.dev` copies out of search.
+
+**Blocked: a guide for people leaving Microsoft To Do.** Microsoft
+[retires the apps on 30 June 2027](https://support.microsoft.com/en-us/planner/to-do-to-planner)
+and offers personal accounts no replacement, so this is the most timely topic
+available. The importer exists, but the published 0.4.0 Linux build and the hosted
+web app were checked and have no `ULTRA_MS_TODO_OAUTH_CLIENT_ID`, so its button is
+hidden. Publish the guide once a released build shows the button.
+
+**AI search.** Google's
+[guide to generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+says ordinary SEO applies, and that `llms.txt`, chunked text and special markup are
+not needed. This site therefore has no `llms.txt`. `robots.txt` allows every
+crawler, including [OAI-SearchBot](https://developers.openai.com/api/docs/bots),
+which ChatGPT search requires. Clear first-hand pages and independent mentions
+matter more than markup.
+
+Still open, outside this repository: Search Console and Bing Webmaster Tools, a
+`www` redirect, GitHub topics, and directory listings.
+
 ## Gaps the search results show
 
 - **"Todoist alternative" queries** are held by directories (AlternativeTo,
@@ -169,7 +193,7 @@ Each ends with the feature that makes the method easy, not a hard sell.
   Settings, no API token; what carries over and what does not, such as
   recurrence rules, reminders and completed tasks). Do not promise a time like
   "five minutes".
-- **Move from TickTick to Ultra Tasks** (built-in importer for the TickTick
+- **Move from TickTick to Ultra Tasks** (published 1 January 2027: built-in importer for the TickTick
   backup CSV; the app's wiki page 2.22 lists what carries over, including due
   times and next due dates of recurring tasks).
 - A short "what does not carry over" box on each, because honesty here earns

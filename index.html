@@ -72,7 +72,16 @@
             "screenshot": "https://ultratasks.app/assets/shot-today-light.webp",
             "sameAs": ["https://github.com/ultra-tasks/ultra-tasks"],
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "author": { "@type": "Person", "name": "Adrian Chase" }
+            "author": { "@type": "Person", "name": "Adrian Chase" },
+            "publisher": { "@id": "https://ultratasks.app/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://ultratasks.app/#organization",
+            "name": "Ultra Tasks",
+            "url": "https://ultratasks.app/",
+            "logo": "https://ultratasks.app/assets/logo.svg",
+            "sameAs": ["https://github.com/ultra-tasks"]
           },
           {
             "@type": "WebSite",
@@ -401,7 +410,11 @@
             </li>
             <li>
               <h3>Switching is easy</h3>
-              <p>Bring your tasks over from Todoist or TickTick in one pass.</p>
+              <p>
+                Bring your tasks over from
+                <a href="/guides/move-from-todoist/">Todoist</a> or
+                <a href="/guides/move-from-ticktick/">TickTick</a>.
+              </p>
             </li>
             <li>
               <h3>Works with your tools</h3>
@@ -537,6 +550,10 @@
               <a
                 href="https://github.com/ultra-tasks/ultra-tasks/blob/main/LICENSING.md"
                 >About the license</a
+              >
+              ·
+              <a href="/guides/encrypted-to-do-list/"
+                >What encryption protects</a
               >
               ·
               <a href="/privacy-policy/">Read the privacy policy</a>
@@ -690,6 +707,15 @@
           </div>
           <div class="faq-list">
             <details>
+              <summary>What is Ultra Tasks?</summary>
+              <p>
+                Ultra Tasks is a free, open-source to-do list, daily planner and
+                time tracker for Windows, macOS, Linux, Android and the web. It
+                stores your tasks on your device, works offline and needs no
+                account. It is in beta and maintained by Adrian Chase.
+              </p>
+            </details>
+            <details>
               <summary>Is Ultra Tasks free?</summary>
               <p>
                 Yes. The app is free and open source, licensed under the GNU
@@ -771,10 +797,9 @@
               <p>
                 Yes. Settings has importers for both. They only add projects,
                 tags and tasks and never change or remove what you already have
-                in Ultra Tasks. Start with the
-                <a href="/guides/move-from-todoist/"
-                  >step-by-step guide for moving from Todoist</a
-                >.
+                in Ultra Tasks. Follow the guide for
+                <a href="/guides/move-from-todoist/">Todoist</a> or
+                <a href="/guides/move-from-ticktick/">TickTick</a>.
               </p>
             </details>
             <details>
@@ -807,7 +832,10 @@
                 created by Johannes Millan and its contributors. It builds on
                 that foundation with a focus on a clearer everyday interface.
                 The projects are independently maintained; Ultra Tasks is not
-                an official upstream release.
+                an official upstream release. See
+                <a href="/guides/ultra-tasks-vs-super-productivity/"
+                  >how the two compare</a
+                >.
               </p>
             </details>
           </div>

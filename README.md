@@ -60,8 +60,9 @@ if the final domain differs.
 - A dedicated `/download/` page (see [Downloads and releases](#downloads-and-releases)).
 - A FAQ in native disclosures, download links, GitHub links, and upstream
   attribution.
-- A `/guides/` section for search: one folder per guide, starting with a
-  step-by-step guide to moving from Todoist (see [Guides](#guides)).
+- A `/guides/` section for search, one folder per guide: switching from Todoist
+  and TickTick, the quick add cheat sheet, encrypted to-do lists, and how Ultra
+  Tasks compares with Super Productivity (see [Guides](#guides)).
 - A keyboard-accessible mobile menu. Content, links and the FAQ remain usable
   without JavaScript.
 - Search basics: title and description, canonical URL, Open Graph and Twitter
@@ -393,6 +394,12 @@ build logs and deployment history in Workers & Pages → `ultra-tasks`.
 `ultratasks.app` is attached in the project's Custom domains settings. The apex
 CNAME points to `ultra-tasks-2no.pages.dev`; Cloudflare manages DNS and HTTPS.
 Do not deploy the repository root: only `dist/` contains the public site files.
+
+### Search visibility of the pages.dev copies
+
+`_headers` sends `X-Robots-Tag: noindex` on the `pages.dev` addresses only, so
+search engines index `ultratasks.app` and not the identical copies or preview
+deployments. `npm run build` copies the file into `dist/`.
 
 ### Caching and the 404 page
 

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>End-to-end encrypted to-do lists: what is protected, what isn’t</title>
+    <meta
+      name="description"
+      content="What end-to-end encryption means for a to-do list, what a sync server can still see, and how Ultra Tasks, Todoist and TickTick describe their protection."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://ultratasks.app/guides/encrypted-to-do-list/"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Ultra Tasks" />
+    <meta property="og:title" content="End-to-end encrypted to-do lists: what is protected and what is not" />
+    <meta
+      property="og:description"
+      content="What end-to-end encryption means for a to-do list, what a sync server can still see, and how Ultra Tasks, Todoist and TickTick describe their protection."
+    />
+    <meta
+      property="og:image"
+      content="https://ultratasks.app/assets/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Ultra Tasks Today view showing a calm list of everyday tasks."
+    />
+    <meta
+      property="og:url"
+      content="https://ultratasks.app/guides/encrypted-to-do-list/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/assets/fonts/rubik-400.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/rubik-700.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="/script.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "headline": "End-to-end encrypted to-do lists: what is protected and what is not",
+            "description": "What end-to-end encryption means for a to-do list, what a sync server can still see, and how Ultra Tasks, Todoist and TickTick describe their protection.",
+            "datePublished": "2027-01-01",
+            "dateModified": "2027-01-01",
+            "inLanguage": "en",
+            "mainEntityOfPage": "https://ultratasks.app/guides/encrypted-to-do-list/",
+            "image": "https://ultratasks.app/assets/og-image.png",
+            "author": { "@type": "Person", "name": "Adrian Chase" },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Ultra Tasks",
+              "url": "https://ultratasks.app/"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Ultra Tasks",
+                "item": "https://ultratasks.app/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://ultratasks.app/guides/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "End-to-end encrypted to-do lists: what is protected and what is not"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Ultra Tasks home"
+          ><img src="/assets/logo.svg" width="32" height="32" alt="" /><span
+            >Ultra Tasks</span
+          ></a
+        >
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="main-navigation" aria-label="Main navigation">
+          <a href="/#how">How it works</a>
+          <a href="/#privacy">Privacy</a>
+          <a href="/#compare">Compare</a>
+          <a href="/#faq">FAQ</a>
+          <a href="/guides/" aria-current="page">Guides</a>
+          <a
+            href="https://github.com/ultra-tasks/ultra-tasks"
+            class="nav-github"
+            >GitHub</a
+          >
+          <a href="https://app.ultratasks.app/">Try in browser</a>
+          <a href="https://app.ultratasks.app/account?view=login" data-account-link="login" hidden>Sign in</a>
+          <a class="button button-small" href="/download/">Download</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+<article class="guide">
+<header class="guide-head narrow">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<ol>
+<li><a href="/guides/">Guides</a></li>
+<li aria-current="page">Encrypted to-do lists</li>
+</ol>
+</nav>
+<h1>An encrypted to-do list:<br /><em>what it protects.</em></h1>
+<p class="guide-lede">With end-to-end encryption, your tasks are locked on your device before they sync, and only your devices hold the key. Encryption “at rest” is different: the provider holds the key.</p>
+<p class="guide-meta">By Adrian Chase · Updated <time datetime="2027-01-01">1 January 2027</time> · Sources read 1 January 2027</p>
+</header>
+<div class="prose narrow">
+<div class="callout">
+<p><strong>In short</strong></p>
+<ul>
+<li><strong>In transit:</strong> protected on the way to the server.</li>
+<li><strong>At rest:</strong> protected on the server’s disks, with keys the provider controls.</li>
+<li><strong>End to end:</strong> encrypted before it leaves your device. The server stores data it cannot read.</li>
+<li>No sync at all is the simplest protection: tasks that never leave your device need no server to trust.</li>
+</ul>
+</div>
+<h2 id="compare">What three task apps say</h2>
+<div class="comparison-scroll" tabindex="0" role="region" aria-label="How three task apps describe encryption; scroll horizontally on smaller screens">
+<table>
+<thead>
+<tr><th scope="col"></th><th scope="col">Ultra Tasks</th><th scope="col">Todoist</th><th scope="col">TickTick</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Encryption described</th><td>End to end with UltraSync (beta)</td><td>In transit and at rest</td><td>At rest</td></tr>
+<tr><th scope="row">Where tasks live</th><td>Your device, plus sync if you turn it on</td><td>Todoist’s servers on AWS</td><td>TickTick’s servers on AWS in the United States</td></tr>
+<tr><th scope="row">Run your own sync server</th><td>Yes</td><td>Not offered on its security page</td><td>Not offered on its security page</td></tr>
+</tbody>
+</table>
+</div>
+<p>The Todoist and TickTick columns summarise their public security pages (<a href="https://www.todoist.com/security">Todoist</a>, <a href="https://ticktick.com/security">TickTick</a>). Neither page mentions end-to-end encryption. That does not mean anyone is reading your tasks. It means the protection rests on the provider’s rules rather than on keys only you hold.</p>
+<h2 id="hidden">What UltraSync hides from the server</h2>
+<p>Tasks, projects, notes, tags and settings are encrypted on your device before they are sent. The server never receives your password or recovery key in readable form, so it cannot unlock them.</p>
+<h2 id="visible">What the server can still see</h2>
+<p>End-to-end encryption protects content, not every trace of activity. An UltraSync server can see:</p>
+<ul>
+<li>your email address, and the name of each device you sign in from</li>
+<li>the size and timing of your encrypted records</li>
+<li>the IP address you connect from</li>
+<li>a public calendar feed, if you choose to publish one. Feeds are readable by the server and by anyone with the link.</li>
+</ul>
+<h2 id="limits">What encryption cannot do for you</h2>
+<ul>
+<li><strong>Protect an unlocked device.</strong> Your tasks are stored on the device itself. Use its screen lock and disk encryption.</li>
+<li><strong>Recover a lost key.</strong> If you lose both your password and your recovery key, nobody can restore the synced data. Save the recovery key and keep a backup.</li>
+<li><strong>Prove itself.</strong> UltraSync is in beta, and an independent cryptographic review is still pending. The code is open for anyone to read.</li>
+</ul>
+<h2 id="other-sync">If you use WebDAV or OneDrive instead</h2>
+<p>Ultra Tasks can also sync through WebDAV or OneDrive. Encryption is optional there: set an encryption password during setup, and your data is encrypted on your device with a key you choose. Skip it, and the file in that storage is readable by whoever can open it.</p>
+<h2 id="ask">Four questions to ask any task app</h2>
+<ol>
+<li>Does it say “end-to-end”, or only “encrypted”?</li>
+<li>Who can reset your password and still show you your data? If the provider can do it alone, the provider can reach the data.</li>
+<li>Which details stay visible, such as titles, dates or reminders?</li>
+<li>Can you read the code, run the server, or use it with no sync at all?</li>
+</ol>
+<h2 id="questions">Questions</h2>
+<div class="faq-list">
+<details>
+<summary>Is Ultra Tasks encrypted without an account?</summary>
+<p>Without sync, your tasks stay on your device and are not sent to us. They are not separately encrypted there, so rely on your device’s disk encryption. Backups you export can be protected with a passphrase.</p>
+</details>
+<details>
+<summary>Can I host the sync server myself?</summary>
+<p>Yes. The UltraSync server is open source, and the Docker image is on the <a href="/download/#self-host">download page</a>.</p>
+</details>
+<details>
+<summary>Does the web app sync?</summary>
+<p>Not yet. The web app keeps your tasks in that browser only.</p>
+</details>
+</div>
+<p class="guide-sources">Details about UltraSync come from its <a href="https://github.com/ultra-tasks/ultra-tasks-server/blob/main/docs/v1-sync-model.md">published sync model</a>, the <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/docs/wiki/3.08-Sync-Integration-Comparison.md">sync comparison</a> and our <a href="/privacy-policy/">privacy policy</a>.</p>
+<div class="download-panel guide-cta">
+            <h2 id="try">Ready to try it?</h2>
+            <p>Free, open source, and no account needed.</p>
+            <div class="hero-actions">
+              <a class="button" href="/download/"
+                ><span>Download for <span data-os-name>desktop</span></span></a
+              >
+              <a class="button button-quiet" href="/">About Ultra Tasks</a>
+            </div>
+          </div>
+</div>
+</article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="/" aria-label="Ultra Tasks home"
+              ><img src="/assets/logo.svg" width="28" height="28" alt="" /><span
+                >Ultra Tasks</span
+              ></a
+            >
+            <p>A little calm for your everyday.</p>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="/#how">How it works</a>
+            <a href="/privacy-policy/">Privacy policy</a>
+            <a href="/#compare">Compare</a>
+            <a href="/#faq">FAQ</a>
+            <a href="/download/">Download</a>
+            <a href="/guides/">Guides</a>
+            <a href="https://github.com/ultra-tasks/ultra-tasks">GitHub</a>
+            <a href="https://github.com/ultra-tasks/ultra-tasks/issues"
+              >Say hello</a
+            >
+          </nav>
+        </div>
+        <p class="footer-note" id="site-analytics">
+          <strong>About this website.</strong> It uses
+          <a href="https://www.cloudflare.com/web-analytics/"
+            >Cloudflare Web Analytics</a
+          >
+          to count visits: your browser loads a small script from Cloudflare and
+          reports each page view. Cloudflare says it uses no cookies or
+          localStorage and does not fingerprint visitors for analytics. The
+          Ultra Tasks app itself has no analytics.
+        </p>
+        <div class="footer-bottom">
+          <p>
+            © <span id="copyright-year">2026</span> Ultra Tasks. Independently
+            maintained by Adrian Chase. Licensed under the
+            <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/LICENSE"
+              >GNU AGPL</a
+            >.
+          </p>
+          <p>
+            Built on
+            <a href="https://github.com/super-productivity/super-productivity"
+              >Super Productivity</a
+            >. Made possible by open source.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

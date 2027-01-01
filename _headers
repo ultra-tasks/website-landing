@@ -1,0 +1,7 @@
+# The pages.dev addresses serve the same site as ultratasks.app. Keep those
+# copies, and every preview deployment, out of search results.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
