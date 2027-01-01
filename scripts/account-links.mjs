@@ -1,7 +1,7 @@
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-// The official UltraSync account dashboard (published with Ultra Tasks 0.3.0).
+// The official Ultra Tasks account dashboard (published with Ultra Tasks 0.3.0).
 export const OFFICIAL_ACCOUNT_URL = "https://app.ultratasks.app";
 
 // PUBLIC_ACCOUNT_URL unset: link to the official dashboard. Set to an empty

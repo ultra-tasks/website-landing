@@ -168,17 +168,17 @@
 <tr><th scope="col"></th><th scope="col">Ultra Tasks</th><th scope="col">Todoist</th><th scope="col">TickTick</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">Encryption described</th><td>End to end with UltraSync (beta)</td><td>In transit and at rest</td><td>At rest</td></tr>
+<tr><th scope="row">Encryption described</th><td>End to end with Ultra Tasks sync (beta)</td><td>In transit and at rest</td><td>At rest</td></tr>
 <tr><th scope="row">Where tasks live</th><td>Your device, plus sync if you turn it on</td><td>Todoist’s servers on AWS</td><td>TickTick’s servers on AWS in the United States</td></tr>
 <tr><th scope="row">Run your own sync server</th><td>Yes</td><td>Not offered on its security page</td><td>Not offered on its security page</td></tr>
 </tbody>
 </table>
 </div>
 <p>The Todoist and TickTick columns summarise their public security pages (<a href="https://www.todoist.com/security">Todoist</a>, <a href="https://ticktick.com/security">TickTick</a>). Neither page mentions end-to-end encryption. That does not mean anyone is reading your tasks. It means the protection rests on the provider’s rules rather than on keys only you hold.</p>
-<h2 id="hidden">What UltraSync hides from the server</h2>
+<h2 id="hidden">What Ultra Tasks sync hides from the server</h2>
 <p>Tasks, projects, notes, tags and settings are encrypted on your device before they are sent. The server never receives your password or recovery key in readable form, so it cannot unlock them.</p>
 <h2 id="visible">What the server can still see</h2>
-<p>End-to-end encryption protects content, not every trace of activity. An UltraSync server can see:</p>
+<p>End-to-end encryption protects content, not every trace of activity. An Ultra Tasks sync server can see:</p>
 <ul>
 <li>your email address, and the name of each device you sign in from</li>
 <li>the size and timing of your encrypted records</li>
@@ -189,7 +189,7 @@
 <ul>
 <li><strong>Protect an unlocked device.</strong> Your tasks are stored on the device itself. Use its screen lock and disk encryption.</li>
 <li><strong>Recover a lost key.</strong> If you lose both your password and your recovery key, nobody can restore the synced data. Save the recovery key and keep a backup.</li>
-<li><strong>Prove itself.</strong> UltraSync is in beta, and an independent cryptographic review is still pending. The code is open for anyone to read.</li>
+<li><strong>Prove itself.</strong> Ultra Tasks sync is in beta, and an independent cryptographic review is still pending. The code is open for anyone to read.</li>
 </ul>
 <h2 id="other-sync">If you use WebDAV or OneDrive instead</h2>
 <p>Ultra Tasks can also sync through WebDAV or OneDrive. Encryption is optional there: set an encryption password during setup, and your data is encrypted on your device with a key you choose. Skip it, and the file in that storage is readable by whoever can open it.</p>
@@ -208,14 +208,14 @@
 </details>
 <details>
 <summary>Can I host the sync server myself?</summary>
-<p>Yes. The UltraSync server is open source, and the Docker image is on the <a href="/download/#self-host">download page</a>.</p>
+<p>Yes. The Ultra Tasks sync server is open source, and the Docker image is on the <a href="/download/#self-host">download page</a>.</p>
 </details>
 <details>
 <summary>Does the web app sync?</summary>
 <p>Not yet. The web app keeps your tasks in that browser only.</p>
 </details>
 </div>
-<p class="guide-sources">Details about UltraSync come from its <a href="https://github.com/ultra-tasks/ultra-tasks-server/blob/main/docs/v1-sync-model.md">published sync model</a>, the <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/docs/wiki/3.08-Sync-Integration-Comparison.md">sync comparison</a> and our <a href="/privacy-policy/">privacy policy</a>.</p>
+<p class="guide-sources">Details about Ultra Tasks sync come from its <a href="https://github.com/ultra-tasks/ultra-tasks-server/blob/main/docs/v1-sync-model.md">published sync model</a>, the <a href="https://github.com/ultra-tasks/ultra-tasks/blob/main/docs/wiki/3.08-Sync-Integration-Comparison.md">sync comparison</a> and our <a href="/privacy-policy/">privacy policy</a>.</p>
 <div class="download-panel guide-cta">
             <h2 id="try">Ready to try it?</h2>
             <p>Free, open source, and no account needed.</p>

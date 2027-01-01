@@ -251,7 +251,7 @@ for (const page of [home, downloadPage]) {
 }
 
 // Every navigation bar carries the same two calls to action: the sign-in link
-// for UltraSync (hidden by the build when no account server is set) and Download.
+// for Ultra Tasks sync (hidden by the build when no account server is set) and Download.
 for (const page of pages.filter((candidate) => candidate.html.includes('id="main-navigation"'))) {
   const sign = page.html.match(
     /<a\s+href="([^"]+)"\s+data-account-link="login"\s+hidden>Sign in<\/a>/,

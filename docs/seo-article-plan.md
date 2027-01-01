@@ -18,7 +18,7 @@ The app's differentiators, each taken from its docs and README:
 1. Open source under the GNU AGPL-3.0-only (inherited Super Productivity code
    keeps its MIT notices), and no ads, analytics or telemetry in the app.
 2. Offline-first: core features need no account and no connection.
-3. UltraSync (beta since 0.3.0): private, end-to-end encrypted account sync,
+3. Ultra Tasks sync (beta since 0.3.0): private, end-to-end encrypted account sync,
    open source and self-hostable (Docker), with an account dashboard (two-factor,
    passkeys, recovery keys). The official service has closed sign-ups for now;
    the always-free plan and possible paid plans are the maintainer's promise,
@@ -32,10 +32,10 @@ The app's differentiators, each taken from its docs and README:
 
 Always keep the honest caveats next to these claims: early development
 (beta), Windows, macOS, Linux x64 and Android only (iOS and hosted web are "coming
-soon"), UltraSync in beta with closed sign-ups and no independent cryptographic
+soon"), Ultra Tasks sync in beta with closed sign-ups and no independent cryptographic
 review yet, collaboration not available, unsigned Windows builds and macOS
 builds that are not notarized, and no app-store listings. Do not publish
-detailed security or collaboration claims about UltraSync beyond what its
+detailed security or collaboration claims about Ultra Tasks sync beyond what its
 published design documents and release notes say.
 
 ## Status (6 November 2026)
@@ -43,7 +43,7 @@ published design documents and release notes say.
 Done (also 8 November 2026): a `/download/` page with per-platform direct
 downloads, release notes snippet, Docker image and checksums, driven by
 `data/release.json` (see "Downloads and releases" in the README), and a Sign in
-link for UltraSync. Done: the on-page basics below, a static `/guides/` section (see "Guides" in
+link for Ultra Tasks sync. Done: the on-page basics below, a static `/guides/` section (see "Guides" in
 the README for how to add a page), the first guide ("Move from Todoist to Ultra
 Tasks"), a sitemap that `npm run check` keeps complete, `sameAs` and
 `screenshot` in the structured data, and `max-image-preview:large`.
@@ -141,12 +141,12 @@ Grouped by intent. "Bottom" means someone is close to choosing a tool.
 - **Is your to-do list private? What Todoist, TickTick and others can see.**
   Cite published security pages only; no speculation.
 - **End-to-end encryption in a task app: what it covers and what it does not.**
-  Write it as a general explainer plus what is true today (UltraSync's
-  end-to-end encryption in beta). Describe UltraSync only as far as its
+  Write it as a general explainer plus what is true today (Ultra Tasks sync's
+  end-to-end encryption in beta). Describe Ultra Tasks sync only as far as its
   documented design goes, including what metadata a server can see.
-- **Sync your tasks without trusting a cloud:** UltraSync on your own server, or
+- **Sync your tasks without trusting a cloud:** Ultra Tasks sync on your own server, or
   WebDAV. Step-by-step with screenshots.
-- **Self-hosting UltraSync** (for the r/selfhosted audience): a guide that
+- **Self-hosting Ultra Tasks sync** (for the r/selfhosted audience): a guide that
   follows `ultra-tasks-server/deploy/README.md`, once someone has run the
   published image end to end. The download page already links the image and the
   setup guide.
@@ -154,7 +154,7 @@ Grouped by intent. "Bottom" means someone is close to choosing a tool.
   self-hosters can do, why it keeps the app and its sync open, and how upstream's
   MIT code fits. Link to `LICENSING.md` rather than paraphrasing the legal detail.
 - **No account, no tracking: how Ultra Tasks keeps your data local.**
-- **Pieces for UltraSync's wider launch:** an encrypted, open-source and
+- **Pieces for Ultra Tasks sync's wider launch:** an encrypted, open-source and
   self-hostable task sync with a free plan is a rare combination in search
   results. Prepare the announcement (sign-ups opening) and a comparison for that
   day. Write the collaboration guide only when collaboration ships.

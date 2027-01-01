@@ -49,7 +49,7 @@ if the final domain differs.
 - Four numbered steps (Capture, Plan, Focus, Organize), each with a real
   screenshot or snippet, then a plain grid of smaller details.
 - Privacy, local storage, sync, and the GNU AGPL license, with a "Beta" card for
-  UltraSync (end-to-end encrypted, open source and self-hostable, with a Sign in
+  Ultra Tasks sync (end-to-end encrypted, open source and self-hostable, with a Sign in
   link). The card is HTML, not a screenshot.
 - A sourced comparison with Todoist and TickTick.
 - A "Try it right now" section and hero button that open the hosted web app at
@@ -115,7 +115,8 @@ and earlier MIT-licensed releases stay MIT-licensed. The page says this in its
 license FAQ and links to `LICENSING.md`, so keep that wording in step with the
 file when it changes. The page does not call the whole project "MIT" anywhere.
 
-**UltraSync.** Release 0.3.0 (8 November 2026) shipped UltraSync, the private,
+**Ultra Tasks sync.** Release 0.3.0 (8 November 2026) shipped Ultra Tasks sync (called
+UltraSync until January 2027), the private,
 end-to-end encrypted account sync with an account dashboard at
 `app.ultratasks.app/account` and a self-hostable server (the
 `ultra-tasks-server` repository). The copy follows the release notes: it is a
@@ -151,7 +152,7 @@ the structured data, the download page cards, the download button labels in
 `script.js`, and any guide that names a version. `softwareVersion` follows the
 manifest automatically.
 
-Sync options other than UltraSync (WebDAV and OneDrive) are described only as
+Sync options other than Ultra Tasks sync (WebDAV and OneDrive) are described only as
 "also available"; saved Dropbox, Nextcloud and local-file connections still work
 in the app as deprecated connections, but the page does not promote them.
 
@@ -199,7 +200,7 @@ Search optimisation notes and a plan for future articles are in
 
 ## Downloads and releases
 
-`/download/` lists every platform, the Docker image for self-hosting UltraSync,
+`/download/` lists every platform, the Docker image for self-hosting Ultra Tasks sync,
 a snippet of the latest release notes and the SHA-256 checksums. File links go
 through stable addresses on this site, such as `/download/windows`,
 `/download/macos`, `/download/linux-appimage` and `/download/android`. Each one
@@ -243,14 +244,14 @@ not-notarized warnings come from the release notes.
 
 ### Sign in link
 
-The header on every page has a **Sign in** link to UltraSync's account dashboard
-(`https://app.ultratasks.app/account?view=login`), and the home page's UltraSync
+The header on every page has a **Sign in** link to the Ultra Tasks account dashboard
+(`https://app.ultratasks.app/account?view=login`), and the home page's Ultra Tasks sync
 card and the self-hosting section repeat it. The markup is
 `<a data-account-link="login" hidden>`; the build removes `hidden` and sets the
 address. Leave `PUBLIC_ACCOUNT_URL` unset to use the official dashboard, set it
 to an empty value to remove the links, or set it to another HTTPS origin for a
 self-hosted account server (see `.env.example` and
-`docs/account-integration.md`). The UltraSync card, FAQ and download page also
+`docs/account-integration.md`). The Ultra Tasks sync card, FAQ and download page also
 offer `data-account-link="signup"` links now that official registration is open.
 
 ### Sign-in hand-off for the mobile apps (`/oauth-callback/`)
@@ -310,11 +311,11 @@ section if the result differs.
 ## Privacy policy
 
 `privacy-policy/index.html`, served at `/privacy-policy/`, is one policy for the website, the
-downloadable apps and UltraSync. Every page footer links to it, and the home
+downloadable apps and Ultra Tasks sync. Every page footer links to it, and the home
 page, the download page and the sitemap do too. `npm run check` fails if the page
 stops making its core statements (no analytics in the apps, Cloudflare Web
 Analytics as the website's only counter, encrypted sync confidentiality and the
-readable public calendar export exception, what UltraSync stores, the update
+readable public calendar export exception, what Ultra Tasks sync stores, the update
 check, store data, deletion, contact) or if a footer loses the link.
 
 The maintainer's brief was: analytics on the website only; none in the apps
@@ -330,7 +331,7 @@ these change):
   start and then daily, on by default (`misc.isCheckForUpdates`). It is skipped on
   the Microsoft Store, Mac App Store and Snap builds and never runs on mobile or
   the web.
-- **What UltraSync stores beyond email and ciphertext.** The server repository's
+- **What Ultra Tasks sync stores beyond email and ciphertext.** The server repository's
   `docs/v1-sync-model.md` says end-to-end encryption does not hide the account
   email, device and session metadata, record sizes, timing or routing metadata.
   The migrations add a display name or username, a device name per session, a
