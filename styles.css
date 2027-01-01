@@ -1108,6 +1108,33 @@ sup {
   color: var(--teal);
   font-weight: 600;
 }
+.guide-group {
+  margin-top: clamp(48px, 7vw, 72px);
+  font-size: clamp(28px, 4vw, 38px);
+}
+.guide-group-note {
+  margin-top: 12px;
+  color: var(--muted);
+}
+.guide-pairs {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.guide-pairs li {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr) minmax(0, 6fr);
+  gap: 4px 20px;
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.guide-pairs a {
+  color: var(--teal);
+}
+@media (max-width: 640px) {
+  .guide-pairs li {
+    grid-template-columns: 1fr;
+  }
+}
 .guide-more {
   margin-top: 28px;
   color: var(--muted);
