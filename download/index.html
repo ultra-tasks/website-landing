@@ -136,7 +136,7 @@
             <p class="dl-version">
               <span>
                 <!-- release:version -->
-                Version <strong>0.4.0</strong> · 24 November 2026
+                Version <strong>0.5.0</strong> · 2 January 2027
                 <!-- /release:version -->
               </span>
             </p>
@@ -151,11 +151,11 @@
             <h2 id="dl-notes-title">What’s new</h2>
             <ul class="dl-highlights">
               <!-- release:highlights -->
-              <li>Sign in by email in the app or continue in your browser.</li>
-              <li>Tasks added during an interrupted first sync are preserved when setup resumes.</li>
-              <li>Publish an opt-in calendar subscription from the account page when the server has feeds enabled.</li>
-              <li>Connect GitHub, GitLab, Linear, or Trello with guided sign-in in supported builds.</li>
-              <li>Copy and paste tasks, and undo common task actions.</li>
+              <li>Weekly tasks you complete no longer come back when another device adds its own copy.</li>
+              <li>A new import screen shows each source, now with Microsoft To Do sign-in in the desktop app.</li>
+              <li>When two devices change the same task, list or day, many more cases keep both changes.</li>
+              <li>Connect assistants such as Claude Desktop and choose which projects and actions each can use.</li>
+              <li>Try the Tauri preview, a smaller version of the desktop app, next to the main one.</li>
               <!-- /release:highlights -->
             </ul>
             <p class="dl-notes-link">
@@ -187,9 +187,9 @@
             </p>
             <div class="dl-downloads">
               <!-- release:files-windows -->
-              <a class="button" href="/download/windows"><span>Download installer</span><span class="dl-size">264 MB</span></a>
+              <a class="button" href="/download/windows"><span>Download installer</span><span class="dl-size">265 MB</span></a>
               <ul class="dl-files">
-                <li><a href="/download/windows-portable">Portable app <span class="dl-kind">.exe</span></a><span class="dl-size">264 MB</span></li>
+                <li><a href="/download/windows-portable">Portable app <span class="dl-kind">.exe</span></a><span class="dl-size">265 MB</span></li>
               </ul>
               <!-- /release:files-windows -->
             </div>
@@ -216,12 +216,12 @@
             </p>
             <div class="dl-downloads">
               <!-- release:files-macos -->
-              <a class="button" href="/download/macos"><span>Download for Mac</span><span class="dl-size">243 MB</span></a>
+              <a class="button" href="/download/macos"><span>Download for Mac</span><span class="dl-size">244 MB</span></a>
               <ul class="dl-files">
-                <li><a href="/download/macos-apple-silicon">Apple Silicon <span class="dl-kind">.dmg</span></a><span class="dl-size">139 MB</span></li>
+                <li><a href="/download/macos-apple-silicon">Apple Silicon <span class="dl-kind">.dmg</span></a><span class="dl-size">140 MB</span></li>
                 <li><a href="/download/macos-intel">Intel <span class="dl-kind">.dmg</span></a><span class="dl-size">145 MB</span></li>
-                <li><a href="/download/macos-apple-silicon-zip">Apple Silicon <span class="dl-kind">.zip</span></a><span class="dl-size">134 MB</span></li>
-                <li><a href="/download/macos-intel-zip">Intel <span class="dl-kind">.zip</span></a><span class="dl-size">140 MB</span></li>
+                <li><a href="/download/macos-apple-silicon-zip">Apple Silicon <span class="dl-kind">.zip</span></a><span class="dl-size">135 MB</span></li>
+                <li><a href="/download/macos-intel-zip">Intel <span class="dl-kind">.zip</span></a><span class="dl-size">141 MB</span></li>
               </ul>
               <!-- /release:files-macos -->
             </div>
@@ -248,10 +248,10 @@
             </p>
             <div class="dl-downloads">
               <!-- release:files-linux -->
-              <a class="button" href="/download/linux-appimage"><span>Download AppImage</span><span class="dl-size">144 MB</span></a>
+              <a class="button" href="/download/linux-appimage"><span>Download AppImage</span><span class="dl-size">145 MB</span></a>
               <ul class="dl-files">
-                <li><a href="/download/linux-deb">Debian, Ubuntu <span class="dl-kind">.deb</span></a><span class="dl-size">117 MB</span></li>
-                <li><a href="/download/linux-rpm">Fedora, openSUSE <span class="dl-kind">.rpm</span></a><span class="dl-size">103 MB</span></li>
+                <li><a href="/download/linux-deb">Debian, Ubuntu <span class="dl-kind">.deb</span></a><span class="dl-size">118 MB</span></li>
+                <li><a href="/download/linux-rpm">Fedora, openSUSE <span class="dl-kind">.rpm</span></a><span class="dl-size">104 MB</span></li>
               </ul>
               <!-- /release:files-linux -->
             </div>
@@ -281,7 +281,7 @@
               <!-- release:files-android -->
               <ul class="dl-files">
                 <li><a href="/download/android">Standard <span class="dl-kind">.apk</span></a><span class="dl-size">25 MB</span></li>
-                <li><a href="/download/android-fdroid">Without Google Play services <span class="dl-kind">.apk</span></a><span class="dl-size">24 MB</span></li>
+                <li><a href="/download/android-fdroid">Without Google Play services <span class="dl-kind">.apk</span></a><span class="dl-size">25 MB</span></li>
               </ul>
               <!-- /release:files-android -->
             </div>
@@ -343,6 +343,74 @@
               The web version does not sync between devices yet, and clearing
               the site’s data erases your tasks, so export a backup from
               Settings now and then.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="dl-section container"
+        id="optional-downloads"
+        aria-labelledby="optional-title"
+      >
+        <h2 id="optional-title">Optional downloads</h2>
+        <div class="dl-grid">
+          <article class="dl-card" id="tauri" aria-labelledby="tauri-title">
+            <div class="dl-card-top">
+              <h3 id="tauri-title">Tauri preview</h3>
+              <span class="pill">Preview</span>
+            </div>
+            <p class="dl-spec">Windows, macOS and Linux</p>
+            <p>
+              A smaller version of the desktop app that we are testing. It
+              installs as a separate app, Ultra Tasks Tauri, and leaves your
+              main app and its data alone.
+            </p>
+            <div class="dl-downloads">
+              <!-- release:files-tauri -->
+              <ul class="dl-files">
+                <li><a href="/download/tauri-windows">Windows, Intel/AMD <span class="dl-kind">.exe</span></a><span class="dl-size">10 MB</span></li>
+                <li><a href="/download/tauri-windows-arm64">Windows, ARM64 <span class="dl-kind">.exe</span></a><span class="dl-size">10 MB</span></li>
+                <li><a href="/download/tauri-macos-apple-silicon">Mac, Apple Silicon <span class="dl-kind">.dmg</span></a><span class="dl-size">12 MB</span></li>
+                <li><a href="/download/tauri-macos-intel">Mac, Intel <span class="dl-kind">.dmg</span></a><span class="dl-size">12 MB</span></li>
+                <li><a href="/download/tauri-linux-appimage">Linux <span class="dl-kind">.AppImage</span></a><span class="dl-size">92 MB</span></li>
+                <li><a href="/download/tauri-linux-deb">Debian, Ubuntu <span class="dl-kind">.deb</span></a><span class="dl-size">13 MB</span></li>
+                <li><a href="/download/tauri-linux-rpm">Fedora, openSUSE <span class="dl-kind">.rpm</span></a><span class="dl-size">13 MB</span></li>
+              </ul>
+              <!-- /release:files-tauri -->
+            </div>
+            <p class="dl-note">
+              Some features are missing, and Ultra Tasks sync needs one extra
+              step on Windows and macOS 14 or later. It does not work on Linux
+              yet. <a href="/download/release-notes">How to set it up</a>
+            </p>
+          </article>
+
+          <article
+            class="dl-card"
+            id="claude-extension"
+            aria-labelledby="claude-extension-title"
+          >
+            <div class="dl-card-top">
+              <h3 id="claude-extension-title">Claude Desktop extension</h3>
+            </div>
+            <p class="dl-spec">For the main desktop app</p>
+            <p>
+              Connects Claude Desktop to Ultra Tasks on the same computer. You
+              choose which projects and actions it can use.
+            </p>
+            <div class="dl-downloads">
+              <!-- release:files-assistants -->
+              <ul class="dl-files">
+                <li><a href="/download/claude-extension">Claude Desktop extension <span class="dl-kind">.mcpb</span></a><span class="dl-size">4 KB</span></li>
+              </ul>
+              <!-- /release:files-assistants -->
+            </div>
+            <p class="dl-note">
+              <a
+                href="https://github.com/ultra-tasks/ultra-tasks/blob/main/docs/wiki/2.23-Connect-an-AI-Assistant.md"
+                >Setup guide</a
+              >
             </p>
           </article>
         </div>
@@ -415,11 +483,11 @@
             </p>
             <!-- release:server -->
             <p class="dl-label">Image · Linux AMD64 and ARM64</p>
-            <div class="dl-code"><pre><code id="server-image-command">docker pull ghcr.io/ultra-tasks/ultra-tasks-server:sha-72f48b7a7ed9e8166e90f1e20bd51630f96bb5bb</code></pre><button class="dl-copy" type="button" data-copy="#server-image-command" hidden>Copy</button></div>
-            <p class="dl-meta">Digest <code>sha256:6f20f889dcf760ca51363b1ae97b02d6633c27cb4c9890869a0fa9301de0eb6d</code></p>
-            <p class="dl-meta">Server 0.1.0-beta.4 · 20 November 2026</p>
+            <div class="dl-code"><pre><code id="server-image-command">docker pull ghcr.io/ultra-tasks/ultra-tasks-server:sha-f2fae4c9a197054bdd11bfdf676483ee640975cb</code></pre><button class="dl-copy" type="button" data-copy="#server-image-command" hidden>Copy</button></div>
+            <p class="dl-meta">Digest <code>sha256:6297f4f52431359bf06c2e3ed97bebee41a3473256f01a421ca600c5a5b064d0</code></p>
+            <p class="dl-meta">Server 0.1.0-beta.5 · 1 January 2027</p>
             <div class="dl-actions">
-              <a class="button" href="/download/server-compose"><span>Download Compose bundle</span><span class="dl-size">73 KB</span></a>
+              <a class="button" href="/download/server-compose"><span>Download Compose bundle</span><span class="dl-size">74 KB</span></a>
               <a class="button button-quiet" href="/download/server-compose-checksum">Checksum</a>
             </div>
             <!-- /release:server -->
@@ -497,20 +565,28 @@
                 </caption>
                 <!-- release:checksums -->
                 <tbody>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-Setup.exe</th><td><code>5dc54f0dea92b8cfbb2c038defdb8b8461bc512d7499951ada366cae2ee439a6</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-Portable.exe</th><td><code>2e9a3dc528a1119c39767935a78a44e87865bf5f96890dfb8ebd9bc05480885e</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-universal.dmg</th><td><code>b6a3324b091bfbd0fa1946d5c2ac43c25062278c377697c53b1c9da2ea556fdc</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-arm64.dmg</th><td><code>f03a8c4d63ea9dd723055ccc100a3e0b7135ea8fe347265edff7f07fc40f8757</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-x64.dmg</th><td><code>eb5d8e55a4c3bac30677d9c38b1c7918ba9a094929f57ef97ce4dbfdfd178dbf</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-arm64.zip</th><td><code>f7d20625d7826a5151e06923fa0976e16aac58a631ad90a28de489a7f0976afd</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-x64.zip</th><td><code>9ae8647220244caa576941fe9928563f152bcf6cb52a10f82de6147e68975989</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-x86_64.AppImage</th><td><code>bd761fe5d8a0fe17193f9907cff6ff2dc1f9accaf7d2e1c21217aba27385d837</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-amd64.deb</th><td><code>86f1aac4d0bd346c4ece7db8076603c9f01e112371f35e65ff86d5d43b55d3da</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-x86_64.rpm</th><td><code>34bba49fb232fb3e35008b31c70a312b35a5efa1c6e7d641d58ccd30e03ff034</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-Android.apk</th><td><code>0af73790fcbfcc9d591399ecebbaad56f1d2d094a6148d561a1f288ae5c135b5</code></td></tr>
-                  <tr><th scope="row">Ultra-Tasks-0.4.0-Android-FDroid.apk</th><td><code>9b8342ea4999539bdbfbd7e10b48a3417959af4f02b5de429a9cb31d05926268</code></td></tr>
-                  <tr><th scope="row">ultra-tasks-web-0.4.0.tar.gz</th><td><code>8f5d45062a13a8e81b3e87ab03965f060078d33c3b2dab7846e5ea0263c32ec6</code></td></tr>
-                  <tr><th scope="row">ultra-tasks-web-0.4.0.tar.gz.sha256</th><td><code>b39673253cc1f401000aadd6fa56aa8fd352c8f39e4e6ecb7bbdfe73b70f37b1</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-Setup.exe</th><td><code>4b66544d23b1717dffa5a5c6d6a30e4a55801df92ed939e8dce9e721e2e3dfc8</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-Portable.exe</th><td><code>c4048c61f5b1b40957d5a935d076b3932a4257d4fb78d44327198c3eb55bd6cc</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-universal.dmg</th><td><code>61d3c6a27e2df25af2ae34c315c8e4f3c263c692c7ede1523f7bf780722e2b88</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-arm64.dmg</th><td><code>382ac740fb85def8a370853de24e92675e6f64b988aaa6faf758f598deafb3fc</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-x64.dmg</th><td><code>d04a44ba96ead7cd745de81d2916e0dcf73a24d34249edac6137baab1b6826d9</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-arm64.zip</th><td><code>31dd631ee58057c7561bc67b51711b5fc70911a9272adf84260e065af7488e68</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-x64.zip</th><td><code>ad2f0da4aa11ce2c774f42479b1b4a773e762adf0f0ecfa368df6138b5f5cab8</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-x86_64.AppImage</th><td><code>f28b18c5e0a19fdd02599739690643fd9348fe996e979dc235488ce4d72d46ab</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-amd64.deb</th><td><code>bcd86ca7bbd43cca72bfa325bd90eb8304f977b526b3a0b5a0497e6fcc898c74</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-x86_64.rpm</th><td><code>1e6ab61bd2f858d0ab2958fdb2e1de5012f69d9003c4e70853c3d148d039199e</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-Android.apk</th><td><code>9be05ab13fbda5a2e830c0f3ecaf62c7b24c8bc5f53c84c5ac7da252bd17fae2</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-0.5.0-Android-FDroid.apk</th><td><code>dbb837cfeab149da16647b677d35a53846198057fa41a9e24e724b383c208689</code></td></tr>
+                  <tr><th scope="row">ultra-tasks-web-0.5.0.tar.gz</th><td><code>a3c368b841c3c6e933ac1a29bf8c13afc019d8a13692714506df9a09abe436d2</code></td></tr>
+                  <tr><th scope="row">ultra-tasks-web-0.5.0.tar.gz.sha256</th><td><code>7fe8844628a83163e593d2d4f3180777a33593b4b51d128635308f230ae5e032</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-Windows-x64.exe</th><td><code>73c8367ae2a0c07110dfc0dcc7b22e68d87406c002ae8e08174064b3fa5ca65d</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-Windows-arm64.exe</th><td><code>733419000faaea1f2c38a9318aeca4faee03a404bbf9e46d4d3db05e7feb6612</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-macOS-arm64.dmg</th><td><code>8168df9ff056e47b11f38f6f49c3a903a1cd6085eeaa321b23fe0e9c22183e65</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-macOS-x64.dmg</th><td><code>d189d0c33aaa23ee79ef4f019dcf229c081814913fbbd33cf05d4262db69a569</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-Linux-x64.AppImage</th><td><code>47d28d571318ee364b9b19cd08a6b1ba1253ee0857b5452b08a24e28d287d6d4</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-Linux-x64.deb</th><td><code>2de4e7568ab869dfe398be41c354747f853dbf8592776224c79d756b24b77c69</code></td></tr>
+                  <tr><th scope="row">Ultra-Tasks-Tauri-Preview-0.5.0-Linux-x64.rpm</th><td><code>72733f2f75be12ae5edde75e11e13a5d7822898b2dad317adbf2d29375ea4799</code></td></tr>
+                  <tr><th scope="row">ultra-tasks.mcpb</th><td><code>f51be9ebd182028b44d824ededecb2923d813cc295d8959a5fae1093fcdf887c</code></td></tr>
                 </tbody>
                 <!-- /release:checksums -->
               </table>

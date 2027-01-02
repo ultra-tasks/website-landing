@@ -26,17 +26,25 @@ export const APP_FILES = [
   { id: "windows", platform: "windows", pattern: /-Setup\.exe$/, primary: true, button: "Download installer", label: "Installer", kind: ".exe" },
   { id: "windows-portable", platform: "windows", pattern: /-Portable\.exe$/, label: "Portable app", kind: ".exe" },
   { id: "macos", platform: "macos", pattern: /-universal\.dmg$/, primary: true, button: "Download for Mac", label: "Universal", kind: ".dmg" },
-  { id: "macos-apple-silicon", platform: "macos", pattern: /-arm64\.dmg$/, label: "Apple Silicon", kind: ".dmg" },
-  { id: "macos-intel", platform: "macos", pattern: /-x64\.dmg$/, label: "Intel", kind: ".dmg" },
+  { id: "macos-apple-silicon", platform: "macos", pattern: /^(?!.*-Tauri-).*-arm64\.dmg$/, label: "Apple Silicon", kind: ".dmg" },
+  { id: "macos-intel", platform: "macos", pattern: /^(?!.*-Tauri-).*-x64\.dmg$/, label: "Intel", kind: ".dmg" },
   { id: "macos-apple-silicon-zip", platform: "macos", pattern: /-arm64\.zip$/, label: "Apple Silicon", kind: ".zip" },
   { id: "macos-intel-zip", platform: "macos", pattern: /-x64\.zip$/, label: "Intel", kind: ".zip" },
-  { id: "linux-appimage", platform: "linux", pattern: /\.AppImage$/, primary: true, button: "Download AppImage", label: "AppImage", kind: ".AppImage" },
-  { id: "linux-deb", platform: "linux", pattern: /\.deb$/, label: "Debian, Ubuntu", kind: ".deb" },
-  { id: "linux-rpm", platform: "linux", pattern: /\.rpm$/, label: "Fedora, openSUSE", kind: ".rpm" },
+  { id: "linux-appimage", platform: "linux", pattern: /^(?!.*-Tauri-).*\.AppImage$/, primary: true, button: "Download AppImage", label: "AppImage", kind: ".AppImage" },
+  { id: "linux-deb", platform: "linux", pattern: /^(?!.*-Tauri-).*\.deb$/, label: "Debian, Ubuntu", kind: ".deb" },
+  { id: "linux-rpm", platform: "linux", pattern: /^(?!.*-Tauri-).*\.rpm$/, label: "Fedora, openSUSE", kind: ".rpm" },
   { id: "android", platform: "android", pattern: /-Android\.apk$/, label: "Standard", kind: ".apk" },
   { id: "android-fdroid", platform: "android", pattern: /-Android-FDroid\.apk$/, label: "Without Google Play services", kind: ".apk" },
   { id: "web-bundle", platform: "web", pattern: /^ultra-tasks-web-.*\.tar\.gz$/, optional: true, primary: true, button: "Download web bundle", label: "Self-hosted web bundle", kind: ".tar.gz" },
   { id: "web-bundle-checksum", platform: "web", pattern: /^ultra-tasks-web-.*\.tar\.gz\.sha256$/, optional: true, label: "Web bundle checksum", kind: ".sha256" },
+  { id: "tauri-windows", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Windows-x64\.exe$/, optional: true, label: "Windows, Intel/AMD", kind: ".exe" },
+  { id: "tauri-windows-arm64", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Windows-arm64\.exe$/, optional: true, label: "Windows, ARM64", kind: ".exe" },
+  { id: "tauri-macos-apple-silicon", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-macOS-arm64\.dmg$/, optional: true, label: "Mac, Apple Silicon", kind: ".dmg" },
+  { id: "tauri-macos-intel", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-macOS-x64\.dmg$/, optional: true, label: "Mac, Intel", kind: ".dmg" },
+  { id: "tauri-linux-appimage", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.AppImage$/, optional: true, label: "Linux", kind: ".AppImage" },
+  { id: "tauri-linux-deb", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.deb$/, optional: true, label: "Debian, Ubuntu", kind: ".deb" },
+  { id: "tauri-linux-rpm", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.rpm$/, optional: true, label: "Fedora, openSUSE", kind: ".rpm" },
+  { id: "claude-extension", platform: "assistants", pattern: /^ultra-tasks\.mcpb$/, optional: true, label: "Claude Desktop extension", kind: ".mcpb" },
   { id: "checksums", platform: null, pattern: /^SHA256SUMS\.txt$/, label: "SHA256SUMS.txt", kind: ".txt" },
 ];
 export const SERVER_FILES = [
@@ -57,6 +65,8 @@ export const REGIONS = [
   "files-linux",
   "files-android",
   "files-web",
+  "files-tauri",
+  "files-assistants",
   "server",
   "checksums",
 ];
@@ -257,6 +267,8 @@ const RENDERERS = {
   "files-linux": (manifest) => renderFiles(manifest, "linux"),
   "files-android": (manifest) => renderFiles(manifest, "android"),
   "files-web": (manifest) => renderFiles(manifest, "web"),
+  "files-tauri": (manifest) => renderFiles(manifest, "tauri"),
+  "files-assistants": (manifest) => renderFiles(manifest, "assistants"),
   server: (manifest) => {
     const [bundle, checksum] = serverFiles(manifest);
     const { server } = manifest;
