@@ -759,6 +759,16 @@ sup {
   box-shadow: inset 0 0 0 1px var(--line);
   text-align: center;
 }
+.platform-icon {
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+.platform-list .platform-icon {
+  margin: 0 auto 8px;
+  font-size: 30px;
+  color: var(--teal);
+}
 .platform-list strong {
   font-size: 17px;
 }
@@ -1259,6 +1269,18 @@ sup {
   font-size: 26px;
   letter-spacing: -0.02em;
   word-spacing: normal;
+}
+.dl-card h3 .platform-icon {
+  display: inline-block;
+  margin-right: 10px;
+  vertical-align: -0.12em;
+  color: var(--teal);
+}
+.dl-files .platform-icon {
+  display: inline-block;
+  margin-right: 8px;
+  vertical-align: -0.12em;
+  color: var(--teal);
 }
 .dl-badge {
   padding: 4px 12px;

@@ -37,13 +37,13 @@ export const APP_FILES = [
   { id: "android-fdroid", platform: "android", pattern: /-Android-FDroid\.apk$/, label: "Without Google Play services", kind: ".apk" },
   { id: "web-bundle", platform: "web", pattern: /^ultra-tasks-web-.*\.tar\.gz$/, optional: true, primary: true, button: "Download web bundle", label: "Self-hosted web bundle", kind: ".tar.gz" },
   { id: "web-bundle-checksum", platform: "web", pattern: /^ultra-tasks-web-.*\.tar\.gz\.sha256$/, optional: true, label: "Web bundle checksum", kind: ".sha256" },
-  { id: "tauri-windows", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Windows-x64\.exe$/, optional: true, label: "Windows, Intel/AMD", kind: ".exe" },
-  { id: "tauri-windows-arm64", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Windows-arm64\.exe$/, optional: true, label: "Windows, ARM64", kind: ".exe" },
-  { id: "tauri-macos-apple-silicon", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-macOS-arm64\.dmg$/, optional: true, label: "Mac, Apple Silicon", kind: ".dmg" },
-  { id: "tauri-macos-intel", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-macOS-x64\.dmg$/, optional: true, label: "Mac, Intel", kind: ".dmg" },
-  { id: "tauri-linux-appimage", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.AppImage$/, optional: true, label: "Linux", kind: ".AppImage" },
-  { id: "tauri-linux-deb", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.deb$/, optional: true, label: "Debian, Ubuntu", kind: ".deb" },
-  { id: "tauri-linux-rpm", platform: "tauri", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.rpm$/, optional: true, label: "Fedora, openSUSE", kind: ".rpm" },
+  { id: "tauri-windows", platform: "tauri", icon: "windows", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Windows-x64\.exe$/, optional: true, label: "Windows, Intel/AMD", kind: ".exe" },
+  { id: "tauri-windows-arm64", platform: "tauri", icon: "windows", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Windows-arm64\.exe$/, optional: true, label: "Windows, ARM64", kind: ".exe" },
+  { id: "tauri-macos-apple-silicon", platform: "tauri", icon: "macos", pattern: /^Ultra-Tasks-Tauri-Preview-.*-macOS-arm64\.dmg$/, optional: true, label: "Mac, Apple Silicon", kind: ".dmg" },
+  { id: "tauri-macos-intel", platform: "tauri", icon: "macos", pattern: /^Ultra-Tasks-Tauri-Preview-.*-macOS-x64\.dmg$/, optional: true, label: "Mac, Intel", kind: ".dmg" },
+  { id: "tauri-linux-appimage", platform: "tauri", icon: "linux", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.AppImage$/, optional: true, label: "Linux", kind: ".AppImage" },
+  { id: "tauri-linux-deb", platform: "tauri", icon: "linux", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.deb$/, optional: true, label: "Debian, Ubuntu", kind: ".deb" },
+  { id: "tauri-linux-rpm", platform: "tauri", icon: "linux", pattern: /^Ultra-Tasks-Tauri-Preview-.*-Linux-x64\.rpm$/, optional: true, label: "Fedora, openSUSE", kind: ".rpm" },
   { id: "claude-extension", platform: "assistants", pattern: /^ultra-tasks\.mcpb$/, optional: true, label: "Claude Desktop extension", kind: ".mcpb" },
   { id: "checksums", platform: null, pattern: /^SHA256SUMS\.txt$/, label: "SHA256SUMS.txt", kind: ".txt" },
 ];
@@ -235,6 +235,9 @@ export function extractHighlights(body, limit = 5) {
 
 const sizeOf = (file) => formatSize(file.asset.size);
 
+const platformIcon = (id) =>
+  `<svg class="platform-icon" aria-hidden="true"><use href="/assets/platform-icons.svg#${id}" /></svg>`;
+
 function renderFiles(manifest, platform) {
   const files = appFiles(manifest).filter((file) => file.platform === platform);
   const primary = files.find((file) => file.primary);
@@ -249,7 +252,7 @@ function renderFiles(manifest, platform) {
     lines.push('<ul class="dl-files">');
     for (const file of others) {
       lines.push(
-        `  <li><a href="${file.path}">${escapeHtml(file.label)} <span class="dl-kind">${escapeHtml(file.kind)}</span></a><span class="dl-size">${sizeOf(file)}</span></li>`,
+        `  <li><a href="${file.path}">${file.icon ? platformIcon(file.icon) : ""}${escapeHtml(file.label)} <span class="dl-kind">${escapeHtml(file.kind)}</span></a><span class="dl-size">${sizeOf(file)}</span></li>`,
       );
     }
     lines.push("</ul>");
