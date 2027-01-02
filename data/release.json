@@ -1,115 +1,155 @@
 {
   "app": {
-    "tag": "ultra-tasks-v0.4.0",
-    "publishedAt": "2026-11-24T04:38:19Z",
-    "url": "https://github.com/ultra-tasks/ultra-tasks/releases/tag/ultra-tasks-v0.4.0",
+    "tag": "ultra-tasks-v0.5.0",
+    "publishedAt": "2027-01-02T04:12:38Z",
+    "url": "https://github.com/ultra-tasks/ultra-tasks/releases/tag/ultra-tasks-v0.5.0",
     "assets": [
       {
         "name": "SHA256SUMS.txt",
-        "size": 1346,
-        "sha256": "bafb9e2375145636d962ca39e2927de6cce3214fd10ffe77867093099879bf94"
+        "size": 2226,
+        "sha256": "47a471fbbae6a532a921fd8c8f6eec014de804926ee91a9f4ef7ae4723a9a694"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-amd64.deb",
-        "size": 117049668,
-        "sha256": "86f1aac4d0bd346c4ece7db8076603c9f01e112371f35e65ff86d5d43b55d3da"
+        "name": "Ultra-Tasks-0.5.0-amd64.deb",
+        "size": 117583956,
+        "sha256": "bcd86ca7bbd43cca72bfa325bd90eb8304f977b526b3a0b5a0497e6fcc898c74"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-Android-FDroid.apk",
-        "size": 24234117,
-        "sha256": "9b8342ea4999539bdbfbd7e10b48a3417959af4f02b5de429a9cb31d05926268"
+        "name": "Ultra-Tasks-0.5.0-Android-FDroid.apk",
+        "size": 24750699,
+        "sha256": "dbb837cfeab149da16647b677d35a53846198057fa41a9e24e724b383c208689"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-Android.apk",
-        "size": 24788872,
-        "sha256": "0af73790fcbfcc9d591399ecebbaad56f1d2d094a6148d561a1f288ae5c135b5"
+        "name": "Ultra-Tasks-0.5.0-Android.apk",
+        "size": 25306102,
+        "sha256": "9be05ab13fbda5a2e830c0f3ecaf62c7b24c8bc5f53c84c5ac7da252bd17fae2"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-arm64.dmg",
-        "size": 139052664,
-        "sha256": "f03a8c4d63ea9dd723055ccc100a3e0b7135ea8fe347265edff7f07fc40f8757"
+        "name": "Ultra-Tasks-0.5.0-arm64.dmg",
+        "size": 139602151,
+        "sha256": "382ac740fb85def8a370853de24e92675e6f64b988aaa6faf758f598deafb3fc"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-arm64.zip",
-        "size": 134386004,
-        "sha256": "f7d20625d7826a5151e06923fa0976e16aac58a631ad90a28de489a7f0976afd"
+        "name": "Ultra-Tasks-0.5.0-arm64.zip",
+        "size": 134887057,
+        "sha256": "31dd631ee58057c7561bc67b51711b5fc70911a9272adf84260e065af7488e68"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-Portable.exe",
-        "size": 263867106,
-        "sha256": "2e9a3dc528a1119c39767935a78a44e87865bf5f96890dfb8ebd9bc05480885e"
+        "name": "Ultra-Tasks-0.5.0-Portable.exe",
+        "size": 265074147,
+        "sha256": "c4048c61f5b1b40957d5a935d076b3932a4257d4fb78d44327198c3eb55bd6cc"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-Setup.exe",
-        "size": 264081880,
-        "sha256": "5dc54f0dea92b8cfbb2c038defdb8b8461bc512d7499951ada366cae2ee439a6"
+        "name": "Ultra-Tasks-0.5.0-Setup.exe",
+        "size": 265288919,
+        "sha256": "4b66544d23b1717dffa5a5c6d6a30e4a55801df92ed939e8dce9e721e2e3dfc8"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-universal.dmg",
-        "size": 243058162,
-        "sha256": "b6a3324b091bfbd0fa1946d5c2ac43c25062278c377697c53b1c9da2ea556fdc"
+        "name": "Ultra-Tasks-0.5.0-universal.dmg",
+        "size": 243589672,
+        "sha256": "61d3c6a27e2df25af2ae34c315c8e4f3c263c692c7ede1523f7bf780722e2b88"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-x64.dmg",
-        "size": 144788812,
-        "sha256": "eb5d8e55a4c3bac30677d9c38b1c7918ba9a094929f57ef97ce4dbfdfd178dbf"
+        "name": "Ultra-Tasks-0.5.0-x64.dmg",
+        "size": 145323614,
+        "sha256": "d04a44ba96ead7cd745de81d2916e0dcf73a24d34249edac6137baab1b6826d9"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-x64.zip",
-        "size": 140111419,
-        "sha256": "9ae8647220244caa576941fe9928563f152bcf6cb52a10f82de6147e68975989"
+        "name": "Ultra-Tasks-0.5.0-x64.zip",
+        "size": 140612473,
+        "sha256": "ad2f0da4aa11ce2c774f42479b1b4a773e762adf0f0ecfa368df6138b5f5cab8"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-x86_64.AppImage",
-        "size": 144212163,
-        "sha256": "bd761fe5d8a0fe17193f9907cff6ff2dc1f9accaf7d2e1c21217aba27385d837"
+        "name": "Ultra-Tasks-0.5.0-x86_64.AppImage",
+        "size": 144761753,
+        "sha256": "f28b18c5e0a19fdd02599739690643fd9348fe996e979dc235488ce4d72d46ab"
       },
       {
-        "name": "Ultra-Tasks-0.4.0-x86_64.rpm",
-        "size": 103138437,
-        "sha256": "34bba49fb232fb3e35008b31c70a312b35a5efa1c6e7d641d58ccd30e03ff034"
+        "name": "Ultra-Tasks-0.5.0-x86_64.rpm",
+        "size": 103612413,
+        "sha256": "1e6ab61bd2f858d0ab2958fdb2e1de5012f69d9003c4e70853c3d148d039199e"
       },
       {
-        "name": "ultra-tasks-web-0.4.0.tar.gz",
-        "size": 8772852,
-        "sha256": "8f5d45062a13a8e81b3e87ab03965f060078d33c3b2dab7846e5ea0263c32ec6"
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-Linux-x64.AppImage",
+        "size": 91634168,
+        "sha256": "47d28d571318ee364b9b19cd08a6b1ba1253ee0857b5452b08a24e28d287d6d4"
       },
       {
-        "name": "ultra-tasks-web-0.4.0.tar.gz.sha256",
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-Linux-x64.deb",
+        "size": 13280864,
+        "sha256": "2de4e7568ab869dfe398be41c354747f853dbf8592776224c79d756b24b77c69"
+      },
+      {
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-Linux-x64.rpm",
+        "size": 13286146,
+        "sha256": "72733f2f75be12ae5edde75e11e13a5d7822898b2dad317adbf2d29375ea4799"
+      },
+      {
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-macOS-arm64.dmg",
+        "size": 11573020,
+        "sha256": "8168df9ff056e47b11f38f6f49c3a903a1cd6085eeaa321b23fe0e9c22183e65"
+      },
+      {
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-macOS-x64.dmg",
+        "size": 11745649,
+        "sha256": "d189d0c33aaa23ee79ef4f019dcf229c081814913fbbd33cf05d4262db69a569"
+      },
+      {
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-Windows-arm64.exe",
+        "size": 10230159,
+        "sha256": "733419000faaea1f2c38a9318aeca4faee03a404bbf9e46d4d3db05e7feb6612"
+      },
+      {
+        "name": "Ultra-Tasks-Tauri-Preview-0.5.0-Windows-x64.exe",
+        "size": 10445151,
+        "sha256": "73c8367ae2a0c07110dfc0dcc7b22e68d87406c002ae8e08174064b3fa5ca65d"
+      },
+      {
+        "name": "ultra-tasks-web-0.5.0.tar.gz",
+        "size": 9009470,
+        "sha256": "a3c368b841c3c6e933ac1a29bf8c13afc019d8a13692714506df9a09abe436d2"
+      },
+      {
+        "name": "ultra-tasks-web-0.5.0.tar.gz.sha256",
         "size": 95,
-        "sha256": "b39673253cc1f401000aadd6fa56aa8fd352c8f39e4e6ecb7bbdfe73b70f37b1"
+        "sha256": "7fe8844628a83163e593d2d4f3180777a33593b4b51d128635308f230ae5e032"
+      },
+      {
+        "name": "ultra-tasks.mcpb",
+        "size": 3745,
+        "sha256": "f51be9ebd182028b44d824ededecb2923d813cc295d8959a5fae1093fcdf887c"
       }
     ],
-    "version": "0.4.0",
-    "name": "Ultra Tasks 0.4.0",
+    "version": "0.5.0",
+    "name": "Ultra Tasks 0.5.0",
     "prerelease": false,
     "highlights": [
-      "Sign in by email in the app or continue in your browser.",
-      "Tasks added during an interrupted first sync are preserved when setup resumes.",
-      "Publish an opt-in calendar subscription from the account page when the server has feeds enabled.",
-      "Connect GitHub, GitLab, Linear, or Trello with guided sign-in in supported builds.",
-      "Copy and paste tasks, and undo common task actions."
+      "Weekly tasks you complete no longer come back when another device adds its own copy.",
+      "A new import screen shows each source, now with Microsoft To Do sign-in in the desktop app.",
+      "When two devices change the same task, list or day, many more cases keep both changes.",
+      "Connect assistants such as Claude Desktop and choose which projects and actions each can use.",
+      "Try the Tauri preview, a smaller version of the desktop app, next to the main one."
     ]
   },
   "server": {
-    "tag": "server-v0.1.0-beta.4",
-    "publishedAt": "2026-11-20T05:14:33Z",
-    "url": "https://github.com/ultra-tasks/ultra-tasks-server/releases/tag/server-v0.1.0-beta.4",
+    "tag": "server-v0.1.0-beta.5",
+    "publishedAt": "2027-01-01T19:07:01Z",
+    "url": "https://github.com/ultra-tasks/ultra-tasks-server/releases/tag/server-v0.1.0-beta.5",
     "assets": [
       {
-        "name": "ultra-tasks-server-compose-72f48b7a7ed9e8166e90f1e20bd51630f96bb5bb.tar.gz",
-        "size": 73150,
-        "sha256": "b64f8007c90c3960a20e4090b7e0ec539d184c7a8576bee57661666be1849f2c"
+        "name": "ultra-tasks-server-compose-f2fae4c9a197054bdd11bfdf676483ee640975cb.tar.gz",
+        "size": 73826,
+        "sha256": "9304a6b7d31cb88960808b6b3a7498135f6b2022748fc0d3e846c88512f81c79"
       },
       {
-        "name": "ultra-tasks-server-compose-72f48b7a7ed9e8166e90f1e20bd51630f96bb5bb.tar.gz.sha256",
+        "name": "ultra-tasks-server-compose-f2fae4c9a197054bdd11bfdf676483ee640975cb.tar.gz.sha256",
         "size": 141,
-        "sha256": "fa7cfae8f4d290b63589366987a783d28c09a561c91466f180bcc40c7e471ec8"
+        "sha256": "a68b2718f59c3193e3fd44bda55f681eca2ad7bdc5ea9b96f4aad20031efe8d6"
       }
     ],
-    "version": "0.1.0-beta.4",
+    "version": "0.1.0-beta.5",
     "prerelease": true,
-    "image": "ghcr.io/ultra-tasks/ultra-tasks-server:sha-72f48b7a7ed9e8166e90f1e20bd51630f96bb5bb",
-    "imageDigest": "sha256:6f20f889dcf760ca51363b1ae97b02d6633c27cb4c9890869a0fa9301de0eb6d"
+    "image": "ghcr.io/ultra-tasks/ultra-tasks-server:sha-f2fae4c9a197054bdd11bfdf676483ee640975cb",
+    "imageDigest": "sha256:6297f4f52431359bf06c2e3ed97bebee41a3473256f01a421ca600c5a5b064d0"
   }
 }

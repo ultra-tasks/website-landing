@@ -106,6 +106,24 @@ test("a beta release lists its optional standalone web bundle and checksum", () 
   assert.throws(() => validateManifest(manifest), /exactly one asset for "web-bundle"/);
 });
 
+test("Tauri preview files and the Claude extension never replace the main downloads", () => {
+  const manifest = sample();
+  for (const ending of ["Windows-x64.exe", "Windows-arm64.exe", "macOS-arm64.dmg", "macOS-x64.dmg", "Linux-x64.AppImage", "Linux-x64.deb", "Linux-x64.rpm"]) {
+    manifest.app.assets.push(asset(`Ultra-Tasks-Tauri-Preview-9.9.9-${ending}`));
+  }
+  manifest.app.assets.push(asset("ultra-tasks.mcpb"));
+  validateManifest(manifest);
+  const files = appFiles(manifest);
+  const byId = Object.fromEntries(files.map((file) => [file.id, file.asset.name]));
+  assert.equal(byId["macos-apple-silicon"], "Ultra-Tasks-9.9.9-arm64.dmg");
+  assert.equal(byId["linux-deb"], "Ultra-Tasks-9.9.9-amd64.deb");
+  assert.equal(byId["tauri-macos-apple-silicon"], "Ultra-Tasks-Tauri-Preview-9.9.9-macOS-arm64.dmg");
+  assert.equal(byId["claude-extension"], "ultra-tasks.mcpb");
+  const tauri = files.filter((file) => file.platform === "tauri");
+  assert.equal(tauri.length, 7);
+  assert.ok(tauri.every((file) => !file.primary));
+});
+
 test("a missing download, a bad checksum or an unpinned image is rejected", () => {
   const missing = sample();
   missing.app.assets = missing.app.assets.filter((item) => !item.name.endsWith("Setup.exe"));

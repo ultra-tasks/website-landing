@@ -125,7 +125,7 @@ later, and an independent cryptographic review is pending. The hosted web app is
 live (15 November 2026) as a local-only build: no account, no sync, tasks kept in
 the browser. Browser sync is planned for a later release, so the copy must not
 promise it.
-Server 0.1.0-beta.4 and the hosted 0.4.0 web bundle are live.
+Server 0.1.0-beta.5 and the hosted 0.4.0 web bundle are live.
 Optional public calendar feeds are enabled on the official
 server: consented event exports are readable by the server and anyone with the
 secret link, unlike encrypted task sync. The privacy policy explains the
@@ -142,7 +142,8 @@ and this paragraph together.** The page does not advertise SuperSync.
 (see [Downloads and releases](#downloads-and-releases)): Windows (Setup and
 Portable, x64 and ARM64), macOS (Apple Silicon, Intel and Universal), Linux x64
 (AppImage, DEB, RPM) and Android (signed APKs, with and without Google Play
-services), plus a standalone web bundle and `SHA256SUMS.txt`. Windows builds are unsigned;
+services), plus a standalone web bundle and `SHA256SUMS.txt`. Since 0.5.0 also the opt-in
+Tauri preview and the Claude Desktop extension, under "Optional downloads". Windows builds are unsigned;
 macOS builds are Developer ID signed, notarized and stapled. The iOS beta is
 available through TestFlight invitations. Android is available on Google Play
 via `/download/android-play`. The hosted web app is "Available" and is served from
