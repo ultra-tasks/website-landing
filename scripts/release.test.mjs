@@ -146,10 +146,11 @@ test("redirect rules point to the current release and the Android store listing"
   assert.match(text, /^\/download\/release-notes\s+https:\/\/github\.com\/ultra-tasks\/ultra-tasks\/releases\/tag\/ultra-tasks-v9\.9\.9\s+302$/m);
   assert.match(text, /^\/download\/server-compose\s+.*\/server-v1\.0\.0-beta\.1\/bundle-/m);
   assert.match(text, /^\/download\/android-play\s+https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.ultratasks\s+302$/m);
+  assert.match(text, /^\/download\/windows-store\s+https:\/\/apps\.microsoft\.com\/detail\/9PK998SNVCDS\s+302$/m);
   assert.match(text, /^\/download\/android\s+.*\/Ultra-Tasks-9\.9\.9-Android\.apk\s+302$/m);
   assert.deepEqual(
     redirectRules(manifest).filter((rule) => rule.kind === "page").map((rule) => rule.id),
-    ["android-play", "release-notes", "server-release-notes"],
+    ["android-play", "windows-store", "release-notes", "server-release-notes"],
   );
 });
 

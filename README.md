@@ -143,7 +143,8 @@ and this paragraph together.** The page does not advertise SuperSync.
 Portable, x64 and ARM64), macOS (Apple Silicon, Intel and Universal), Linux x64
 (AppImage, DEB, RPM) and Android (signed APKs, with and without Google Play
 services), plus a standalone web bundle and `SHA256SUMS.txt`. Since 0.5.0 also the opt-in
-Tauri preview and the Claude Desktop extension, under "Optional downloads". Windows builds are unsigned;
+Tauri preview and the Claude Desktop extension, under "Optional downloads". Windows is also on the Microsoft Store
+via `/download/windows-store` (signed by Microsoft); the other Windows builds are unsigned;
 macOS builds are Developer ID signed, notarized and stapled. The iOS beta is
 available through TestFlight invitations. Android is available on Google Play
 via `/download/android-play`. The hosted web app is "Available" and is served from

@@ -54,6 +54,7 @@ export const SERVER_FILES = [
 // Stable addresses that open a store listing or release notes page.
 export const PAGE_LINKS = [
   { id: "android-play", from: () => "https://play.google.com/store/apps/details?id=app.ultratasks" },
+  { id: "windows-store", from: () => "https://apps.microsoft.com/detail/9PK998SNVCDS" },
   { id: "release-notes", from: (m) => m.app.url },
   { id: "server-release-notes", from: (m) => m.server.url },
 ];
